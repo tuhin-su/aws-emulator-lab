@@ -1,0 +1,11 @@
+.env
+*.log
+*.pem
+*.key
+*.crt
+.aws/
+target/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
